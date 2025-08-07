@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Puma Running Shoes",
+    "description": "High-performance shoes for everyday runs.",
+    "price": 3999,
+    "category": "Footwear",
+    "brand": "Puma",
+    "stockQuantity": 20,
+    "isAvailable": true,
+    "imagePath": "images/puma.jpg"
+  },
+  {
+    "name": "Sony Headphones",
+    "description": "Noise-cancelling over-ear headphones.",
+    "price": 8999,
+    "category": "Electronics",
+    "brand": "Sony",
+    "stockQuantity": 15,
+    "isAvailable": true,
+    "imagePath": "images/sony.jpg"
+  },
+  {
+    "name": "Dell Monitor",
+    "description": "24-inch Full HD LED monitor.",
+    "price": 12499,
+    "category": "Computers",
+    "brand": "Dell",
+    "stockQuantity": 10,
+    "isAvailable": true,
+    "imagePath": "images/dell.jpg"
+  }
+]
